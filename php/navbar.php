@@ -1,5 +1,5 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3 shadow">
-  <a class="navbar-brand fw-bold" href="index.php">Materias Usuarios</a>
+  <a class="navbar-brand fw-bold" href="../index.html">Materias Usuarios</a>
   <div class="collapse navbar-collapse">
     <ul class="navbar-nav me-auto">
       <li class="nav-item">
